@@ -1,0 +1,8 @@
+/* Off-token fixture for Stylelint layer one. The #7c3aed is a deliberate test
+   fixture, not a hardcoded observation: it is here so the gate demonstrably FAILS,
+   then passes once you delete it. This is the book's exact injection. */
+.cta {
+  color: #7c3aed;
+  background-color: var(--surface-1);
+  padding: var(--gap-medium);
+}

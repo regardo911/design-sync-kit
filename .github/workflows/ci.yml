@@ -1,0 +1,19 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  offline-surface:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # the offline checkers gate the same way the book runs them: at --max-warnings=0,
+      # no secrets, no network beyond the two dev deps. the run asserts a non-zero check
+      # count and fails if any checker's verdict is wrong.
+      - run: npm install --no-audit --no-fund
+      - run: npm test

@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+
+# Playwright / VRT working state (see chapters/08-drift-recovery/vrt.example.spec.ts)
+test-results/
+playwright-report/
+
+# the round-trip's regenerated state, if you scaffold a project in place
+.design-sync/.cache/
+.ds-sync/
+ds-bundle/

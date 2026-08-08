@@ -1,0 +1,13 @@
+{
+  "readmeHeader": ".design-sync/conventions.md",
+  "guidelinesGlob": ["docs/design/**/*.md"],
+  "provider": {
+    "component": "HarborProvider",
+    "props": { "theme": "light" }
+  },
+  "titleMap": {},
+  "storybookStatic": "",
+  "storybookConfigDir": "",
+  "extraEntries": [],
+  "overrides": {}
+}

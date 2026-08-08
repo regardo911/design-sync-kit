@@ -1,0 +1,20 @@
+{
+  "name": "design-sync-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Companion kit for the book Claude Design Sync: four offline checkers, config/convention templates, and drift-recovery runbooks for the Claude Design <-> Claude Code round-trip.",
+  "license": "MIT",
+  "author": "youcanbuildthings.com",
+  "type": "module",
+  "scripts": {
+    "test": "node test/offline-surface.test.mjs",
+    "check:contrast": "node chapters/11-accessibility-gate/contrast-gate.mjs",
+    "check:tokens": "node chapters/06-token-gate/token-gate.mjs",
+    "check:conventions": "bash chapters/05-design-system-as-code/validate-conventions.sh",
+    "check:css": "stylelint -c chapters/06-token-gate/stylelint.config.json --max-warnings=0"
+  },
+  "devDependencies": {
+    "server-only": "0.0.1",
+    "stylelint": "16.25.0"
+  }
+}

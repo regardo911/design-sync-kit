@@ -1,0 +1,7 @@
+/* The same rule with the raw purple replaced by a token. Stylelint exits 0 here.
+   Run both files and watch the gate flip: off-token.css fails, on-token.css passes. */
+.cta {
+  color: var(--text-body);
+  background-color: var(--surface-1);
+  padding: var(--gap-medium);
+}

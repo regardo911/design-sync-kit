@@ -1,0 +1,8 @@
+{
+  "rules": {
+    "declaration-property-value-allowed-list": {
+      "/color/": ["/^var\\(--/"],
+      "/^(margin|padding|gap)/": ["/^var\\(--/", "0"]
+    }
+  }
+}

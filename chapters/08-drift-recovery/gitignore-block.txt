@@ -1,0 +1,12 @@
+# The .design-sync/ regenerated state — Chapter 8 (also ch02, Appendix A5).
+# Paste these six lines into your .gitignore. Everything else under .design-sync/
+# (config.json, conventions.md, NOTES.md, your owned previews/, overrides/) is
+# durable and gets committed. NOTES.md is the durable notes file; learnings/ is
+# gitignored transient scratch. Get those two backwards and you lose notes or
+# commit scratch.
+.design-sync/sb-reference/
+.design-sync/learnings/
+.design-sync/.cache/
+.design-sync/node_modules
+.ds-sync/
+ds-bundle/

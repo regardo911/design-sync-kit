@@ -1,0 +1,9 @@
+/* A trimmed compiled stylesheet, standing in for your real dist/styles.css.
+   It declares the body-text and surface variables but NOT the medium-gap one, so
+   the validator prints exactly one NOT IN STYLESHEET line. That missing line is the
+   whole lesson: the conventions file named a variable the build never declared. In
+   the book this was the gap-md slip, where the file said one name and the CSS another. */
+:root {
+  --text-body: #1a1a1a;
+  --surface-1: #ffffff;
+}

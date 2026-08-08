@@ -1,0 +1,6 @@
+{
+  "_note": "Harbor's resolved token values, per theme, printed verbatim from Chapter 11. This is a FIXTURE so the gate has something to chew on. Replace it with your own resolved maps and your own usedPairs.",
+  "light": { "--text-body": "#1a1a1a", "--surface-1": "#ffffff" },
+  "dark":  { "--text-body": "#8a8a8a", "--surface-1": "#3a3a3a" },
+  "usedPairs": [ ["--text-body", "--surface-1"] ]
+}

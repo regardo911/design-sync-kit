@@ -1,0 +1,4 @@
+{
+  "readmeHeader": ".design-sync/conventions.md",
+  "guidelinesGlob": ["docs/design/**/*.md"]
+}
